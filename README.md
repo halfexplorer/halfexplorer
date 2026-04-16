@@ -1,5 +1,5 @@
 # 💫 About Me:
-i currently worked at vms <br>i am assistant marketing manager<br>i m currently pursuing bachelor<br>i m a 2nd year BCA student
+i currently worked with @buzybug pvt. ltd. <br> where my role is as a assistant marketing manager<br>i m currently pursuing bachelor<br>i m a 2nd year BCA student
 
 
 ## 🌐 Socials:
